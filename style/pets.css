@@ -11,8 +11,11 @@ header{
     justify-content: center;
     font-size: 100px;
 }
-.body{
-    background-color: beige;
+body{
+    background-image: url(../Image/fontdog.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     
 }
 
@@ -35,7 +38,7 @@ article{
     background-color: blueviolet;
     text-align: center;
     
-}
+}   
 
 img {
     margin-left: 15%;
@@ -43,6 +46,32 @@ img {
     height: 400px;
     box-sizing: border-box;
 }
+
+.buttonpets {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+
+
+}
+
+button{
+    gap:100px;
+    width: 200px;
+    height: 50px;
+    color: white;
+    background-color: rgba(0, 0, 255, 0.315);
+    font-size: 19px;
+    border-radius: 10px;
+}
+
+.fontpets{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+    
 
 
 

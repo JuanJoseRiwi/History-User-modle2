@@ -22,6 +22,8 @@ body{
 .logo{
     width: 10%;
     height: 10%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 .nav li,.nav a{
     color:white;
