@@ -12,12 +12,12 @@ header{
     font-size: 100px;
 }
 body{
-    background-image: url(../Image/fontdog.png);
+    background-image: url("../Image/fontdog.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    
 }
+
 
 .article-container {
     display: grid;
